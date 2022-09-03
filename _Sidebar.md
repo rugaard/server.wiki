@@ -12,6 +12,6 @@
 
 ## DTO
 
-#### Forecast
+### Forecast
 - [Alert](https://github.com/rugaard/weatherkit/blob/main/docs/3.1.1-Alert.md)
 - [Alert details](https://github.com/rugaard/weatherkit/blob/main/docs/3.1.2-AlertDetails.md)
