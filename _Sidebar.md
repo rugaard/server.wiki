@@ -1,0 +1,50 @@
+# Documentation
+
+## Client
+
+- [HTTP Client](https://github.com/rugaard/weatherkit/blob/main/docs/1.0-Client.md)
+
+## Forecast types
+
+- [All forecasts at once](https://github.com/rugaard/weatherkit/blob/main/docs/2.1-AllForecasts.md)
+- [Current weather](https://github.com/rugaard/weatherkit/blob/main/docs/2.2-CurrentWeather.md)
+- [Next hour (minute-by-minute) weather forecasts](https://github.com/rugaard/weatherkit/blob/main/docs/2.3-NextHourForecast.md)
+- [Hourly forecasts](https://github.com/rugaard/weatherkit/blob/main/docs/2.4-HourlyForecast.md)
+- [Daily forecasts](https://github.com/rugaard/weatherkit/blob/main/docs/2.5-DailyForecast.md)
+- [Weather alerts](https://github.com/rugaard/weatherkit/blob/main/docs/2.6-Alerts.md)
+
+## DTO
+
+| Forecasts                                                                                   | Measurements                                                                                 | Miscellaneous                                                                           |
+|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| [Alert](https://github.com/rugaard/weatherkit/blob/main/docs/3.1.1-Alert.md)                | [Cloud cover](https://github.com/rugaard/weatherkit/blob/main/docs/3.2.1-CloudCover.md)      | [Area](https://github.com/rugaard/weatherkit/blob/main/docs/3.3.1-Area.md)              |
+| [Alert details](https://github.com/rugaard/weatherkit/blob/main/docs/3.1.2-AlertDetails.md) | [Direction](https://github.com/rugaard/weatherkit/blob/main/docs/3.2.2-Direction.md)         | [Coordinate](https://github.com/rugaard/weatherkit/blob/main/docs/3.3.2-Coordinate.md)  |
+| [Day](https://github.com/rugaard/weatherkit/blob/main/docs/3.1.3-Day.md)                    | [Humidity](https://github.com/rugaard/weatherkit/blob/main/docs/3.2.3-Humidity.md)           | [Message](https://github.com/rugaard/weatherkit/blob/main/docs/3.3.3-Message.md)        |
+| [Hour](https://github.com/rugaard/weatherkit/blob/main/docs/3.1.4-Hour.md)                  | [Precipitation](https://github.com/rugaard/weatherkit/blob/main/docs/3.2.4-Precipitation.md) | [Moon](https://github.com/rugaard/weatherkit/blob/main/docs/3.3.4-Moon.md)              |
+| [Minute](https://github.com/rugaard/weatherkit/blob/main/docs/3.1.5-Minute.md)              | [Pressure](https://github.com/rugaard/weatherkit/blob/main/docs/3.2.5-Pressure.md)           | [Provider](https://github.com/rugaard/weatherkit/blob/main/docs/3.3.5-Provider.md)      |
+| [Period](https://github.com/rugaard/weatherkit/blob/main/docs/3.1.6-Period.md)              | [Temperature](https://github.com/rugaard/weatherkit/blob/main/docs/3.2.6-Temperature.md)     | [Source](https://github.com/rugaard/weatherkit/blob/main/docs/3.3.6-Source.md)          |
+|                                                                                             | [Visibility](https://github.com/rugaard/weatherkit/blob/main/docs/3.2.7-Visibility.md)       | [Sun times](https://github.com/rugaard/weatherkit/blob/main/docs/3.3.7-SunTimes.md)     |
+|                                                                                             | [Wind](https://github.com/rugaard/weatherkit/blob/main/docs/3.2.8-Wind.md)                   | [Time period](https://github.com/rugaard/weatherkit/blob/main/docs/3.3.8-TimePeriod.md) |
+
+## Enums
+
+| Forecast                                                                                            | Alert                                                                                  |
+|-----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| [Moon](https://github.com/rugaard/weatherkit/blob/main/docs/4.1.1-Moon.md)                          | [Action](https://github.com/rugaard/weatherkit/blob/main/docs/4.2.1-Action.md)         |
+| [Precipitation](https://github.com/rugaard/weatherkit/blob/main/docs/4.1.2-Precipitation.md)        | [Certainty](https://github.com/rugaard/weatherkit/blob/main/docs/4.2.2-Certainty.md)   |
+| [Pressure](https://github.com/rugaard/weatherkit/blob/main/docs/4.1.3-Pressure.md)                  | [Importance](https://github.com/rugaard/weatherkit/blob/main/docs/4.2.3-Importance.md) |
+| [UV Index](https://github.com/rugaard/weatherkit/blob/main/docs/4.1.4-UVIndex.md)                   | [Severity](https://github.com/rugaard/weatherkit/blob/main/docs/4.2.4-Severity.md)     |
+| [Weather condition](https://github.com/rugaard/weatherkit/blob/main/docs/4.1.5-WeatherCondition.md) | [Urgency](https://github.com/rugaard/weatherkit/blob/main/docs/4.2.5-Urgency.md)       |
+
+## Units
+
+| Length                                                                                 | Miscellaneous                                                                          | Pressure                                                                                                                               | Speed                                                                                                    | Temperature                                                                            |
+|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| [Centimeter](https://github.com/rugaard/weatherkit/blob/main/docs/5.1.1-Centimeter.md) | [Bearing](https://github.com/rugaard/weatherkit/blob/main/docs/5.2.1-Bearing.md)       | [Bar](https://github.com/rugaard/weatherkit/blob/main/docs/5.3.1-Bar.md)                                                               | [Foot per second](https://github.com/rugaard/weatherkit/blob/main/docs/5.4.1-FootPerSecond.md)           | [Celsius](https://github.com/rugaard/weatherkit/blob/main/docs/5.5.1-Celsius.md)       |
+| [Foot](https://github.com/rugaard/weatherkit/blob/main/docs/5.1.2-Foot.md)             | [Percentage](https://github.com/rugaard/weatherkit/blob/main/docs/5.2.2-Percentage.md) | [Hectopascal](https://github.com/rugaard/weatherkit/blob/main/docs/5.3.2-Hectopascal.md)                                               | [Kilometer per hour](https://github.com/rugaard/weatherkit/blob/main/docs/5.4.2-KilometerPerHour.md)     | [Fahrenheit](https://github.com/rugaard/weatherkit/blob/main/docs/5.5.2-Fahrenheit.md) |
+| [Inch](https://github.com/rugaard/weatherkit/blob/main/docs/5.1.3-Inch.md)             |                                                                                        | [Kilogram-force per square centimeter](https://github.com/rugaard/weatherkit/blob/main/docs/5.3.3-KilogramForcePerSquareCentimeter.md) | [Kilometer per second](https://github.com/rugaard/weatherkit/blob/main/docs/5.4.3-KilometerPerSecond.md) | [Kelvin](https://github.com/rugaard/weatherkit/blob/main/docs/5.5.3-Kelvin.md)         |
+| [Kilometer](https://github.com/rugaard/weatherkit/blob/main/docs/5.1.4-Kilometer.md)   |                                                                                        | [Kilogram-force per square meter](https://github.com/rugaard/weatherkit/blob/main/docs/5.3.4-KilogramForcePerSquareMeter.md)           | [Knot](https://github.com/rugaard/weatherkit/blob/main/docs/5.4.4-Knot.md)                               |                                                                                        |
+| [Meter](https://github.com/rugaard/weatherkit/blob/main/docs/5.1.5-Meter.md)           |                                                                                        | [Millibar](https://github.com/rugaard/weatherkit/blob/main/docs/5.3.5-Millibar.md)                                                     | [Meter per second](https://github.com/rugaard/weatherkit/blob/main/docs/5.4.5-MeterPerSecond.md)         |                                                                                        |
+| [Mile](https://github.com/rugaard/weatherkit/blob/main/docs/5.1.6-Mile.md)             |                                                                                        | [Pascal](https://github.com/rugaard/weatherkit/blob/main/docs/5.3.6-Pascal.md)                                                         | [Mile per hour](https://github.com/rugaard/weatherkit/blob/main/docs/5.4.6-MilePerHour.md)               |                                                                                        |
+| [Millimeter](https://github.com/rugaard/weatherkit/blob/main/docs/5.1.7-Millimeter.md) |                                                                                        |                                                                                                                                        |                                                                                                          |                                                                                        |
+| [Yard](https://github.com/rugaard/weatherkit/blob/main/docs/5.1.8-Yard.md)             |                                                                                        |                                                                                                                                        |                                                                                                          |                                                                                        |
